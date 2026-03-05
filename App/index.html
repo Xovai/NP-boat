@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control Panel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="Topbar/topbar.css">
+    <link rel="stylesheet" href="Sidebar/sidebar.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside id="sidePanel" class="side-panel">
+        <div class="panel-content" id="sidebar-container">
+            <!-- Sidebar (logo + navbar) will load dynamically -->
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="mainContent" class="main-content">
+
+        <!-- Dashboard Page -->
+        <section id="dashboardPage" class="page active">
+            <div id="topbar-container"></div>
+
+            <div class="dashboard-grid">        
+                
+                <!-- Battery Section -->
+<div class="dash-section battery-section">
+  <h3>Battery Status</h3>
+  <div class="battery-container">
+    
+    <!-- Battery 1 -->
+    <div class="battery-card">
+      <div class="battery-info">
+        <p>Battery 1</p>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">Temperature</span>
+            <span class="info-value" id="batt1-temp">-- °C</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Voltage</span>
+            <span class="info-value" id="batt1-voltage">-- V</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Charge</span>
+            <span class="info-value" id="batt1-charge">-- %</span>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    <!-- Battery 2 -->
+    <div class="battery-card">
+      <div class="battery-info">
+        <p>Battery 2</p>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">Temperature</span>
+            <span class="info-value" id="batt2-temp">-- °C</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Voltage</span>
+            <span class="info-value" id="batt2-voltage">-- V</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Charge</span>
+            <span class="info-value" id="batt2-charge">-- %</span>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+                <div class="dash-section map-section">
+                    <h3>Current GPS & Route</h3>
+                    <div id="mapView" class="map-container">
+                        <iframe
+                            src="Map/onemap Day/onemap.html"
+                            style="border:none; width:100%; height:100%; border-radius:1px;"
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- Current Location -->
+                <div class="dash-section location-section">
+                    <h3>Current Location</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Latitude:</span>
+                            <span class="info-value" id="latitude">1.3521° N</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Longitude:</span>
+                            <span class="info-value" id="longitude">103.8198° E</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Speed:</span>
+                            <span class="info-value speed-value" id="speed">-km/h</span>
+                        </div>
+                        <div class="info-item status-indicator-ok">
+                            <span class="info-label">Mode:</span>
+                            <span class="info-value" id="mode">Autonomous</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-section Camera-section">
+                    <h3>View Camera</h3>
+                    <div id="camView" class="cam-container">
+                        <div class="cam - placeholder">Camera View</div>
+                    </div>
+                </div>
+
+                <!-- Orientation -->
+                <div class="dash-section orientation-section">
+                    <h3>Orientation (Roll, Yaw, Pitch)</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Roll:</span>
+                            <span class="info-value" id="roll">--°</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Yaw (Heading):</span>
+                            <span class="info-value" id="yaw">--°</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Pitch:</span>
+                            <span class="info-value" id="pitch">--°</span>
+                        </div>
+                        <div class="info-item gyro-visual">
+                            <span class="info-label">Visual:</span>
+                            <span class="info-value">Gyro Display [Image]</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-logos">
+      <img src="components/Logo/nparks-logo_no-tagline.svg" alt="N-Parks Logo" class="footer-logo">
+      <img src="components/Logo/NP-logo.png" alt="Ngee Ann Polytechnic Logo" class="footer-logo">
+    </div>
+
+    <div class="footer-text">
+      <span>© 2025 N-Parks</span>
+      <span>In Collaboration with Ngee Ann Polytechnic</span>
+    </div>
+  </div>
+</footer>
+
+        
+
+        
+     
+
+
+    
+       
+
+    <!-- Scripts -->
+    <script src="scripts/batteryFloat.js"></script>
+    <script src="Topbar/topbarclock.js"></script>
+    <script src="scripts/loadTopbar.js"></script>
+    <script src="scripts/sidebarLoader.js"></script>
+
+</body>
+
+
+</html>

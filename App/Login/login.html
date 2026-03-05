@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+  <main>
+    <div class="logo-section">
+      <img src="../components/Logo/nparks-logo_no-tagline.svg" alt="NParks Logo">
+      <h1>Boat Control Panel</h1>
+      <p class="subtitle">BY: Ngee Ann Polytechnic</p>
+    </div>
+
+    <form id="loginForm" autocomplete="on">
+      <div class="input-group">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" placeholder="Username" required />
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="••••••••" required />
+      </div>
+
+      <button type="submit" class="login-btn">Log In</button>
+      <div id="errorMessage" class="error-message">Incorrect credentials. Access Denied.</div>
+    </form>
+
+    <footer>
+      <p>RRIC | Version 1.0.0</p>
+      <p>Ngee Ann Polytechnic</p>
+      <p class="hidden-credit">Xovai Pte Ltd</p>
+    </footer>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+    .nav-item .icon .custom-icon {
+        width: 100%;  /* Makes the image fill the 30px width set for .icon */
+        height: 100%;
+        object-fit: contain; /* Ensures the icon is fully visible and not cropped */
+        vertical-align: middle;
+    }
+    .side-panel.collapsed .logo-section h2 {
+        display: none;
+    }
+    .side-panel.collapsed .logo-section .logo-icon {
+        margin: 0;
+    }
+    .side-panel.collapsed .logo-section {
+        padding: 15px 0;
+    }
+
+    /* Navigation Menu */
+    .nav-menu {
+        display: flex;
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    .nav-item {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        color: white;
+        padding: 15px 20px;
+        transition: background-color 0.2s, border-left 0.2s;
+        border-left: 5px solid transparent;
+    }
+
+    .nav-item:hover {
+        background-color: #34495e;
+    }
+
+    .nav-item.active {
+        background-color: #34495e;
+        border-left-color: var(--accent-color);
+    }
+
+    .nav-item .icon {
+        font-size: 1.3em;
+        width: 30px; 
+        text-align: center;
+    }
+
+    .nav-item .text {
+        margin-left: 15px;
+        white-space: nowrap;
+        opacity: 1;
+        transition: opacity 0.3s;
+    }
+
+    /* Collapsed State Styling */
+    .side-panel.collapsed .nav-item .text {
+        opacity: 0;
+        width: 0;
+        margin: 0;
+    }
+    .side-panel.collapsed .nav-item {
+        justify-content: center;
+    }
+    .nav-item.exit {
+        margin-top: 50px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        color: #e74c3c;
+    }
+
+    h1 {
+    color: var(--text-light);
+    font-size: 25px; font-weight: 700; margin-top: 15px;
+    }

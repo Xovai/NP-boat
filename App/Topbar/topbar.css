@@ -1,0 +1,117 @@
+/* ==============================
+   CSS Variables
+   ============================== */
+:root {
+    --primary-bg-color: #ffffff;
+    --primary-text-color: #333333; /* Better contrast */
+    --label-color: #000000;
+    --accent-color: #00d9ff;
+    --success-color: #28a745; /* Modern green */
+    --warning-color: #ffc107; /* Modern warning yellow */
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* ==============================
+   Top Bar Container
+   ============================== */
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Items align to the left */
+    
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    font-size: 1.25rem; /* ~20px */
+
+    background-color: var(--primary-bg-color, #ffffff);
+    color: var(--primary-text-color, #333333);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px var(--shadow-color);
+}
+
+/* ==============================
+   Time
+   ============================== */
+
+.time {
+  font-weight: bold;
+  font-family: monospace;
+  color: #000000;
+  font-size: 1em;
+
+}
+.clock {
+  font-weight: bold;
+  font-family: monospace;
+  color: #000000;
+  font-size: 1em;
+} 
+
+
+/* ==============================
+   Date
+   ============================== */
+
+.date {
+  font-weight: bold;
+  font-family: monospace;
+  color: #000000;
+  font-size: 1em;
+
+}
+.dates {
+  font-weight: bold;
+  font-family: monospace;
+  color: #000000;
+  font-size: 1em;
+} 
+
+
+
+/* ==============================
+   Status Items
+   ============================== */
+.status-item {
+    display: flex; 
+    align-items: center;
+    margin-right: 30px;
+}
+
+.status-item:last-of-type {
+    margin-right: 0; /* Cleaner edge on last item */
+}
+
+/* Labels inside status items */
+.status-item .label {
+    font-weight: 500;
+    margin-right: 8px;
+    color: var(--label-color, #000000);
+}
+
+/* Values inside status items (including clock and date) */
+
+/* ==============================
+   Contextual Value Colors
+   ============================== */
+.status-item .ambient-temp-value {
+    font-weight: bold;
+  font-family: monospace;
+  color: #000000;
+  font-size: 1em;
+}
+
+.status-item .ambient-humidity-value {
+    font-weight: bold;
+  font-family: monospace;
+  color: #000000;
+  font-size: 1em;
+}
+
+/* ==============================
+   Spacer
+   ============================== */
+.spacer {
+    flex-grow: 1;
+    flex-shrink: 1;
+}

@@ -1,0 +1,29 @@
+{
+  "name": "nparks-control-panel",
+  "productName": "N-Parks Control Panel",
+  "version": "1.0.0",
+  "description": "Live monitoring system by Ngee Ann Polytechnic (NP RRIC).",
+  "author": "NP RRIC",
+  "license": "MIT",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^38.0.0",
+    "electron-prompt": "^1.7.0"
+  },
+  "build": {
+    "appId": "com.np.nparks",
+    "productName": "N-Parks Control Panel",
+    "copyright": "© 2025 Ngee Ann Polytechnic",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "App/**/*",
+      "main.js",
+      "package.json"
+    ]
+  }
+}
